@@ -8,7 +8,7 @@ A pull request (abbreviated as *PR*) is the ability to request a Git
 repository administrator to fetch changes you've made to their repository.
 
 The concept is simple: Lisa has a repository of code. Bart would like to
-help out. Bart creates a copy (what's called a *clone*) of Lisa's code,
+help out. Bart creates a copy (what's called a *fork*) of Lisa's code,
 makes changes, and submits Lisa with a pull request. Lisa can decide
 whether she would like to accept Bart's changes (by pulling the changes
 from Bart's Git repository - hence the name) or not.
@@ -31,7 +31,7 @@ My first Pull Request:
 ======================
 
 While Github provides an [excellent tutorial](https://help.github.com/articles/using-pull-requests/)
-on how to use the pull request functionality, this tutorial is directed
+on how to use the pull request functionality, this tutorial here is directed
 at the CPAN Pull Request Challenge.
 
 Every project you receive will have a Github repository URL. This is where
@@ -49,7 +49,7 @@ Our very own copy
 -----------------
 
 We begin by creating our own copy of the code. This is called a
-*repository clone* and it's fairly easy to do. When opening the repository
+*repository fork* and it's fairly easy to do. When opening the repository
 on Github, we simply press **Fork** on the top right.
 
 Once the forking process finished, Github will host another copy of the
@@ -81,8 +81,8 @@ Once we've cloned our code, we have a directory set up containing the
 entire code. We can simply edit it and commit, but providing this change
 in an isolated form is favored and considered much more helpful.
 
-Git works in branches with the default being "master". By providing your
-code under a new branch (for example, *doc/rework-chapters*) makes it
+Git works in branches with the default being `master`. By providing your
+code under a new branch (for example, `doc/rework-chapters`) makes it
 easy for the author to review it in isolation from the rest of the code
 in the main branch, make any changes they find necessary (which tends to
 happen) and merge it cleanly.
