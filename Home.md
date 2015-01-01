@@ -1,0 +1,5 @@
+Welcome to the resources wiki!
+
+We use this wiki to collect all the documents to help CPAN Pull Request Challenge participants. You're welcomed to help update it and improve it.
+
+* [My first pull request]
