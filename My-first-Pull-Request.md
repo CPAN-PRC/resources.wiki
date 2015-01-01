@@ -161,7 +161,7 @@ and on our Github copy. Now we can send a pull request to the author.
 Submitting the pull request
 ---------------------------
 
-If we go the Github page our own repository copy, Github will display
+If we go to the Github page our own repository copy, Github will display
 a message at the center of the page (right above the directory tree
 of the code) telling us we pushed a new branch, and providing us with
 a button that says **Compare & pull request**.
