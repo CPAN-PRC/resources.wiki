@@ -68,7 +68,7 @@ command to clone it using ssh:
 
     git clone git@github.com:$USERNAME/$REPOSITORY.git
 
-You will to replace **$USERNAME** and **$REPOSITORY** with your username
+You will have to replace **$USERNAME** and **$REPOSITORY** with your username
 and the repository name.
 
 You can also find this path on the right menu between **Settings** and
