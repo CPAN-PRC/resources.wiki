@@ -94,6 +94,8 @@ Using the command line, we simply create a new branch and move to it:
 We then begin reworking the chapters: adding new files, removing old,
 editing the content, structuring the index for them, etc.
 
+It's worth noting that if you remove files, you should remove them with `git rm <file name>` instead of just deleting them.
+
 Committing to commit
 --------------------
 
