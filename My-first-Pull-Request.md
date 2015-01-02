@@ -115,6 +115,8 @@ Now we can commit those:
 
     # ask git to open an editor so you could write your message
     git commit
+    # you can set your preferred editor with the EDITOR environment variable, for example
+    export EDITOR=nano
 
 If you want to know what Git is going to commit, we can run:
 
