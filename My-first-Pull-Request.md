@@ -9,7 +9,7 @@ repository administrator to fetch changes you've made to their repository.
 
 The concept is simple: Lisa has a repository of code. Bart would like to
 help out. Bart creates a copy (what's called a *fork*) of Lisa's code,
-makes changes, and submits Lisa with a pull request. Lisa can decide
+makes changes, and submits a pull request to Lisa. She can then decide
 whether she would like to accept Bart's changes (by pulling the changes
 from Bart's Git repository - hence the name) or not.
 
