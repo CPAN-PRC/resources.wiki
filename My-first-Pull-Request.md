@@ -99,6 +99,27 @@ Committing to commit
 
 A commit is basically a change with a summary and a possible description.
 
+In order to make a commit, you can either have Git open your editor for you
+and let you write a commit message, or simply ask Git to commit with a
+message from the command line without opening an editor.
+
+First, let's add all the files we've edited:
+
+    # assuming we changed/added these files
+    git add lib/Module.pm MANIFEST ...
+
+Now we can commit those:
+
+    # give git the message in the command line
+    git commit -m "short description"
+
+    # ask git to open an editor so you could write your message
+    git commit
+
+If you want to know what Git is going to commit, we can run:
+
+    git status
+
 The commit message is an important piece of the puzzle. It helps understand
 what the change entails, why it's necessary, the importance of it, and a
 historical record of all the relevant bits. Big projects with many
