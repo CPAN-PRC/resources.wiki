@@ -52,13 +52,13 @@ We begin by creating our own copy of the code. This is called a
 *repository fork* and it's fairly easy to do. When opening the repository
 on Github, we simply press **Fork** on the top right.
 
-Once the forking process finished, Github will host another copy of the
+Once the forking process has finished, Github will host another copy of the
 repository under our username. However, since it's on the Github server
 and we don't have access to the server, we actually need to make a local
-copy on our hard drive. We'll be able to edit it and sync it with our Github
+copy on our hard drive. We'll be able to edit it on our computer and sync it with our Github
 copy.
 
-If you're using the **Git** command-line application, we can do this using
+If you're using the **Git** command-line application, you can do this using
 the following command:
 
     git clone https://github.com/$USERNAME/$REPOSITORY.git
