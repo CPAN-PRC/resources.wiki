@@ -6,9 +6,10 @@ Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [I
 * Look for code coverage ([Devel::Cover][DC]), documentation issues or any code issues highlighted from perlcritic ([Perl::Critic][PC]).
 * If you're still hungry for more, search for questions asked on sites like StackOverflow, Perlmonks etc. related to your assigned module. Chances are, if those questions reveal some misunderstanding, that's a documentation or code bug that's *yet* to be fixed. 
 
-See also: [PR Etiquette][3]
+See also: [PR Etiquette][3] and [Pull Request Ideas (from neilb's blog)][4]
 [1]: http://neilb.org/2014/12/31/pr-ideas.html
 [2]: http://irclog.perlgeek.de/pr-challenge/2015-01-02#i_9878435
 [3]: http://neilb.org/2014/12/31/pr-etiquette.html
+[4]: http://neilb.org/2014/12/31/pr-ideas.html
 [DC]: https://metacpan.org/pod/Devel::Cover
 [PC]: https://metacpan.org/pod/Perl::Critic
