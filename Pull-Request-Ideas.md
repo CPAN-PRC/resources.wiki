@@ -1,4 +1,4 @@
-Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [IRC - thanks to SawyerX][2]
+Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [IRC - thanks to Sawyer X][2]
 
 * Start by looking at issue on Github. If issues look ancient or not touched at all, it might be a good idea to buzz module owners about it. They may just have fixed it and not changed issues' status. 
 * Next, go over RT tickets. RT is where modules have their issues filed. This is mostly from cpantesters, although bugs are also filed on Github where possible.
