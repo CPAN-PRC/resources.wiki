@@ -4,3 +4,4 @@ We use this wiki to collect all the documents to help CPAN Pull Request Challeng
 
 * [[My first pull request|my-first-pull-request]]
 * [[Ideas for Pull Request|Pull-Request-Ideas]]
+* [[Handling Dist::Zilla|Handling-Dist::Zilla]]
