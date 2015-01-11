@@ -1,5 +1,5 @@
-Handling Dist::Zilla
-====================
+Dist:: what?
+============
 
 Some participants received projects which, if you check their Github repositories, have no `Makefile.PL`, no `Build.PL`, meta files (such as `META.yml` or `META.json`), or could even have missing tests and missing documentation in the Pod. Instead, those repositories have a `dist.ini` file. Those are distributions that use **Dist::Zilla**.
 
