@@ -1,8 +1,5 @@
 Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [IRC - thanks to Sawyer X][2]
 
-* Look for code coverage ([Devel::Cover][DC]), documentation issues or any code issues highlighted from perlcritic ([Perl::Critic][PC]).
-* If you're still hungry for more, search for questions asked on sites like StackOverflow, Perlmonks etc. related to your assigned module. Chances are, if those questions reveal some misunderstanding, that's a documentation or code bug that's *yet* to be fixed.
-
 ## Code
 
 1. Fix a bug. Have a look at the distribution's bug list, which you'll find linked off
@@ -10,7 +7,7 @@ Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [I
    and the distribution's queue in RT. Some dists have bugs in both places.
 1. Trawl through the code looking for items marked _TODO_, _FIXME_ or comments in code itself
    talking about some other way to do something. 
-1. Use M<strict> and M<warnings>. You may need `no strict 'refs'` in some cases.
+1. Use [strict](https://metacpan.org/pod/strict) and [warnings](https://metacpan.org/pod/warnings). You may need `no strict 'refs'` in some cases.
 1. If the distribution uses old school OO, maybe switch it to use [Moo](https://metacpan.org/pod/Moo).
    Discuss this with the current maintainer before you start it though,
    as they may not want the additional dependencies.
@@ -45,6 +42,9 @@ Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [I
 1. Ensure the [minimum Perl version is specified](http://blogs.perl.org/users/neilb/2014/08/specify-the-min-perl-version-for-your-distribution.html) in the distribution's metadata,
    and in the code.
 1. Ensure the distribution has a `Changes` file.
+1. Run perlcritic ([Perl::Critic][PC]) and see whether that identifies things you could/should address.
+   Everyone has different preferences for perlcritic, so if unsure, check with the maintainer before
+   making changes which might be a matter of taste.
 
 ## Documentation
 
@@ -58,6 +58,11 @@ Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [I
 1. The first paragraph of [the DESCRIPTION section](http://blogs.perl.org/users/neilb/2014/08/craft-the-first-paragraph-of-your-description.html) should be a concise description of what the module
    provides / is for.
 1. Fix typos in the documentation.
+
+## More thoughts
+
+1. If you're still hungry for more, search for questions asked on sites like StackOverflow, Perlmonks etc. related to your assigned module. Chances are, if those questions reveal some misunderstanding, that's a documentation or code bug that's *yet* to be fixed.
+1. See if there's a dedicated IRC channel for the distribution. If so, ask for suggestions in there.
 
 
 See also: [PR Etiquette][3] and [Pull Request Ideas (from neilb's blog)][4]
