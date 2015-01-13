@@ -45,6 +45,9 @@ Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [I
 1. Run perlcritic ([Perl::Critic][PC]) and see whether that identifies things you could/should address.
    Everyone has different preferences for perlcritic, so if unsure, check with the maintainer before
    making changes which might be a matter of taste.
+1. Older dists often have a testsuite called `test.pl` in the toplevel directory, unlike the modern convention,
+   which is a collection of `*.t` files in a `t/` directory. If your dist has a `test.pl`, refactor it.
+1. Older dists will sometimes have the modules in the top directory, rather than in `lib/`. Move them down.
 
 ## Documentation
 
