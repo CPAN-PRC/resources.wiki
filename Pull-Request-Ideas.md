@@ -1,10 +1,64 @@
 Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [IRC - thanks to Sawyer X][2]
 
-* Start by looking at issues on Github. If issues look ancient or not touched at all, it might be a good idea to buzz module owners about it. They may just have fixed it and not changed issues' status. 
-* Next, go over RT tickets. RT is where modules have their issues filed. This is mostly from cpantesters, although bugs are also filed on Github where possible.
-* Trawl through the code looking for items marked _TODO_, _FIXME_ or comments in code itself talking about some other way to do something. 
 * Look for code coverage ([Devel::Cover][DC]), documentation issues or any code issues highlighted from perlcritic ([Perl::Critic][PC]).
-* If you're still hungry for more, search for questions asked on sites like StackOverflow, Perlmonks etc. related to your assigned module. Chances are, if those questions reveal some misunderstanding, that's a documentation or code bug that's *yet* to be fixed. 
+* If you're still hungry for more, search for questions asked on sites like StackOverflow, Perlmonks etc. related to your assigned module. Chances are, if those questions reveal some misunderstanding, that's a documentation or code bug that's *yet* to be fixed.
+
+## Code
+
+1. Fix a bug. Have a look at the distribution's bug list, which you'll find linked off
+   the lefthand sidebar in MetaCPAN. Check for bugs in both the github repo's issues list,
+   and the distribution's queue in RT. Some dists have bugs in both places.
+1. Trawl through the code looking for items marked _TODO_, _FIXME_ or comments in code itself
+   talking about some other way to do something. 
+1. Use M<strict> and M<warnings>. You may need `no strict 'refs'` in some cases.
+1. If the distribution uses old school OO, maybe switch it to use [Moo](https://metacpan.org/pod/Moo).
+   Discuss this with the current maintainer before you start it though,
+   as they may not want the additional dependencies.
+1. Profile the module using [Devel::NYTProf](https://metacpan.org/pod/Devel::NYTProf) and see if you can address
+   any obvious hot-spots.
+1. Look at the other modules that your module is using.
+   Is there a better module that could be used?
+   For example you might replace [File::Slurp](https://metacpan.org/pod/File::Slurp) with the more recent [File::Slurper](https://metacpan.org/pod/File::Slurper).
+   What other replacements could we suggest?
+1. Are there modules being `use`'d that could be `require`'d only if needed?
+1. Re-factor any use of indirect method notation
+   (`Foobar->new` rather than `new Foobar`).
+
+## Tests
+
+1. Add a test for a bug. If there are bugs listed which aren't exposed by the existing
+   testsuite, then you could add a test for one or more of them.
+   Learn about the [TODO block](https://metacpan.org/pod/Test::More#TODO:-BLOCK)
+   in M<Test::More>, so that your test won't stop the module installing.
+1. [Check the coverage of the testsuite](http://blogs.perl.org/users/neilb/2014/08/check-your-test-coverage-with-develcover.html), using [Devel::Cover](https://metacpan.org/pod/Devel::Cover).
+   If it's not 100%, add some tests to improve coverage.
+1. If the distribution has any [CPAN Testers failures](http://blogs.perl.org/users/neilb/2014/08/fix-your-cpan-testers-failures.html), you could try and fix them.
+   This may only require adding a missing pre-requisite module.
+1. Are there regular tests which should be release tests?
+   For example, failing pod coverage shouldn't prevent a module from being installed,
+   so it should be a release test, not a regular test.
+
+## CPAN Conventions
+
+1. Have a look at the distribution on CPANTS, and address anything identified there.
+   ("[get CPANTS clean](http://blogs.perl.org/users/neilb/2014/08/get-cpants-clean-on-cpan-day.html)"). Some of the items covered by CPANTS are listed below.
+1. Ensure the [minimum Perl version is specified](http://blogs.perl.org/users/neilb/2014/08/specify-the-min-perl-version-for-your-distribution.html) in the distribution's metadata,
+   and in the code.
+1. Ensure the distribution has a `Changes` file.
+
+## Documentation
+
+1. Ensure the [module has a good abstract](http://blogs.perl.org/users/neilb/2014/07/give-your-modules-a-good-abstract.html).
+1. Ensure the [module has a good SYNOPSIS](http://blogs.perl.org/users/neilb/2014/07/give-your-modules-a-good-synopsis.html). The SYNOPSIS doesn't have to illustrate every feature of the module,
+   just canonical usage.
+1. Ensure the [module has a good SEE ALSO section](http://blogs.perl.org/users/neilb/2014/07/give-your-module-a-good-see-also-section.html) in the doc.
+   This can take time, as you'll need to search for similar modules.
+   If some of these other modules are more appropriate to use in some situations,
+   you could update the documentation to reflect that too.
+1. The first paragraph of [the DESCRIPTION section](http://blogs.perl.org/users/neilb/2014/08/craft-the-first-paragraph-of-your-description.html) should be a concise description of what the module
+   provides / is for.
+1. Fix typos in the documentation.
+
 
 See also: [PR Etiquette][3] and [Pull Request Ideas (from neilb's blog)][4]
 [1]: http://neilb.org/2014/12/31/pr-ideas.html
