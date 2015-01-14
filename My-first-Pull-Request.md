@@ -195,6 +195,9 @@ and on our Github copy. Now we can send a pull request to the author.
 Submitting the pull request
 ---------------------------
 
+Check again if the repository contains a CONTRIBUTING file, and read it again
+to ensure you are doing things in the way the maintainer expects.
+
 If we go to the Github page containing our own repository copy, Github will display
 a message at the center of the page (right above the directory tree
 of the code) telling us we pushed a new branch, and providing us with
