@@ -42,6 +42,10 @@ at the CPAN Pull Request Challenge.
 Every project you receive will have a Github repository URL. This is where
 the code resides.
 
+First, check if the repository contains a CONTRIBUTING file. Read it first as the
+maintainer of the module may have specific requirements on how to contribute to the
+project.
+
 We will go over the following steps:
 
 1. Making our own copy of the code
