@@ -26,6 +26,11 @@ free and takes only a moment or two.
 
 If you're familiar with SSH keys, you should add yours so you won't have
 to keep repeating your password when you push and pull.
+(You may also want to have a look at [github-keygen](https://github.com/dolmen/github-keygen)
+to ease the creation of your SSH setup; by the way, this is
+[Perl code](https://github.com/dolmen/github-keygen/blob/devel/bin/github-keygen)
+written by a CPAN author where
+[PR are also welcome](https://github.com/dolmen/github-keygen/blob/release/CONTRIBUTING.pod)!).
 
 My first Pull Request:
 ======================
