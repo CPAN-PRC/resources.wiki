@@ -34,6 +34,8 @@ Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [I
 1. Are there regular tests which should be release tests?
    For example, failing pod coverage shouldn't prevent a module from being installed,
    so it should be a release test, not a regular test.
+1. Add Travis support to the distribution - [simple introduction](http://blogs.perl.org/users/neilb/2014/08/try-travis-ci-with-your-cpan-distributions.html).
+   You should talk to the distribution' maintainer before doing this.
 
 ## CPAN Conventions
 
