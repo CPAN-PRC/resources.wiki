@@ -210,3 +210,42 @@ can review it, decide if we want to change the message the author gets
 or not, and then pick **Create pull request**.
 
 Done. :)
+
+Cleaning up after the pull request has been merged
+--------------------------------------------------
+
+At some point in time your pull request will hopefully be merged by the
+distribution's author/maintainer.  This means the branches you created both
+in your local repository and in your fork on GitHub are no longer necessary.
+You can check which branches exist both remotely and locally via:
+
+    git branch -a
+
+where remote branches are prefixed with `remotes` and local branches are
+shown with simply their branch name.
+
+You can remove merged branches in a couple of different ways.
+
+Use the GitHub interface
+========================
+
+On the GitHub page for your pull request, you will see that once it has been
+merged, a message will appear that you can now delete your branch.  Simply
+click on **Delete branch** to remove your branch from your fork on GitHub.
+
+This still leaves a branch in your local copy of the repository.  To remove
+the local branch simply use the Git command:
+
+    git branch -d <branch_name>
+
+Use the Git command line interface
+==================================
+
+The remote and local branches can be deleted via the Git command line alone.
+To remove the remote branch use:
+
+    git push origin --delete <branch_name>
+
+And then you can delete the local branch as in the previous section with:
+
+    git branch -d <branch_name>
