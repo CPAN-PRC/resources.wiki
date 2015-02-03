@@ -226,8 +226,7 @@ shown with simply their branch name.
 
 You can remove merged branches in a couple of different ways.
 
-Use the GitHub interface
-========================
+### Use the GitHub interface
 
 On the GitHub page for your pull request, you will see that once it has been
 merged, a message will appear that you can now delete your branch.  Simply
@@ -238,8 +237,7 @@ the local branch simply use the Git command:
 
     git branch -d <branch_name>
 
-Use the Git command line interface
-==================================
+### Use the Git command line interface
 
 The remote and local branches can be deleted via the Git command line alone.
 To remove the remote branch use:
