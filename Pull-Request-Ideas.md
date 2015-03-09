@@ -20,6 +20,9 @@ Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [I
 1. Are there modules being `use`'d that could be `require`'d only if needed?
 1. Re-factor any use of indirect method notation
    (`Foobar->new` rather than `new Foobar`).
+1. Should any of the modules used have a minimum version specified against them. Check what functionality
+   your assigned dist is using, then look at the Changes file for the relevant modules, to see if there's an
+   important fix or feature that's relied on.
 
 ## Tests
 
