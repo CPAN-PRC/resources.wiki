@@ -5,6 +5,7 @@ Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [I
 1. Fix a bug. Have a look at the distribution's bug list, which you'll find linked off
    the lefthand sidebar in MetaCPAN. Check for bugs in both the github repo's issues list,
    and the distribution's queue in RT. Some dists have bugs in both places.
+1. When fixing bugs, ensure that those bugs are actually _not_ fixed on git master. IOW, they may have been fixed on git master but just not published to CPAN.
 1. Trawl through the code looking for items marked _TODO_, _FIXME_ or comments in code itself
    talking about some other way to do something. 
 1. Use [strict](https://metacpan.org/pod/strict) and [warnings](https://metacpan.org/pod/warnings). You may need `no strict 'refs'` in some cases.
