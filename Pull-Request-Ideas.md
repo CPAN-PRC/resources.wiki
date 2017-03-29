@@ -75,6 +75,7 @@ Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [I
 
 
 See also: [PR Etiquette][3] and [Pull Request Ideas (from neilb's blog)][4]
+
 [1]: http://neilb.org/2014/12/31/pr-ideas.html
 [2]: http://irclog.perlgeek.de/pr-challenge/2015-01-02#i_9878435
 [3]: http://neilb.org/2014/12/31/pr-etiquette.html
