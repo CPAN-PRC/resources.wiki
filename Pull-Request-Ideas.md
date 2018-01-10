@@ -30,7 +30,7 @@ Here are some ideas for tackling PR assignments, rehashed from [NEILB][1] and [I
 1. Add a test for a bug. If there are bugs listed which aren't exposed by the existing
    testsuite, then you could add a test for one or more of them.
    Learn about the [TODO block](https://metacpan.org/pod/Test::More#TODO:-BLOCK)
-   in M<Test::More>, so that your test won't stop the module installing.
+   in [Test::More](https://metacpan.org/pod/Test::More), so that your test won't stop the module installing.
 1. [Check the coverage of the testsuite](http://blogs.perl.org/users/neilb/2014/08/check-your-test-coverage-with-develcover.html), using [Devel::Cover](https://metacpan.org/pod/Devel::Cover).
    If it's not 100%, add some tests to improve coverage.
 1. If the distribution has any [CPAN Testers failures](http://blogs.perl.org/users/neilb/2014/08/fix-your-cpan-testers-failures.html), you could try and fix them.
